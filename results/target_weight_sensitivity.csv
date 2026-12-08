@@ -1,0 +1,4 @@
+weighting_scheme,top20_overlap_with_baseline,top20_overlap_pct,spearman_rank_corr
+Balanced_Baseline,20,100,1
+Genetics_First,17,85,1
+Tractability_First,14,70,1

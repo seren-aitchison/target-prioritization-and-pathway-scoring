@@ -1,0 +1,6 @@
+pathway,pathway_size,top_hits,expected_hits,enrichment_ratio,p_value,fdr
+PI3K_AKT_Signaling,24,5,4,1.25,0.36774111389384645,0.756
+Metabolic_Rewiring,36,7,6,1.17,0.38931505656145265,0.756
+DNA_Repair_DDR,43,7,7.17,0.98,0.6127269166577124,0.756
+Immune_Modulation,35,5,5.83,0.86,0.7429975810917747,0.756
+Cell_Cycle_Checkpoint,42,6,7,0.86,0.7560241934458676,0.756
